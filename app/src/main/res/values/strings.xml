@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AgoraUsers</string>
+
+    <!-- Login -->
+    <string name="login_email_hint">Correo electrónico</string>
+    <string name="login_password_hint">Contraseña</string>
+    <string name="login_button">Iniciar sesión</string>
+    <string name="no_account_text">¿No tienes cuenta? Regístrate</string>
+
+    <!-- Register -->
+    <string name="register_username_hint">Nombre de usuario</string>
+    <string name="register_email_hint">Correo electrónico</string>
+    <string name="register_password_hint">Contraseña</string>
+    <string name="register_button">Registrar</string>
+    <string name="have_account_text">¿Ya tienes cuenta? Inicia sesión</string>
+
+    <!-- Main -->
+    <string name="welcome_text">Bienvenido</string>
+    <string name="admin_manage_users">Administrar usuarios</string>
+    <string name="logout_button">Cerrar sesión</string>
+
+    <!-- Messages -->
+    <string name="msg_fill_fields">Completa todos los campos</string>
+    <string name="msg_email_exists">El correo ya está registrado</string>
+    <string name="msg_register_ok">Registro correcto</string>
+    <string name="msg_register_error">Error al registrar</string>
+    <string name="msg_user_not_found">Usuario no existe</string>
+    <string name="msg_incorrect_credentials">Credenciales incorrectas</string>
+
+    <!-- Defaults -->
+    <string name="admin_email_default">admin@agora.com</string>
+    <string name="admin_password_default">admin123</string>
+</resources>

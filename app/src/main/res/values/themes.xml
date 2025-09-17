@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Theme para la aplicación (Material Light compatible) -->
+    <style name="Theme.Agora" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Colores principales -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+
+        <!-- Fondo y superficies -->
+        <item name="android:windowBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorError">@color/error</item>
+
+        <!-- Tipografía y estilos básicos -->
+        <item name="android:textColorPrimary">@color/black</item>
+        <item name="android:buttonStyle">@style/Widget.MaterialComponents.Button</item>
+
+        <!-- Evitar que se muestre la barra de acción por defecto (use AppCompat toolbar si necesitas) -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>
